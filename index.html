@@ -355,7 +355,7 @@ body{background:transparent}
 /* ---------- Projet ShaSha ---------- */
 .project.featured.reverse{grid-template-columns:1.25fr .9fr}
 @media (max-width:900px){.project.featured.reverse{grid-template-columns:1fr}}
-.shot-link{display:block;text-decoration:none;border-radius:12px}
+.shot-link{display:block;align-self:center;min-width:0;text-decoration:none;border-radius:12px}
 .shot-link .browser{transition:transform .35s ease,box-shadow .35s ease}
 .shot-link:hover .browser{transform:translateY(-4px);box-shadow:0 40px 70px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,138,61,.35)}
 .shot{display:block;width:100%;height:auto;aspect-ratio:1400/875;object-fit:cover;object-position:top}
@@ -565,6 +565,32 @@ body{background:transparent}
         </div>
       </article>
 
+      <article class="project featured">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="p-meta mono"><span class="tag" data-i18n="p1_tag">Projet personnel</span><span>2026</span><span data-i18n="p6_status">Lancement à venir</span></div>
+          <h3>Kamergo</h3>
+          <p class="sub" data-i18n="p6_sub">Application de VTC et de moto-taxi pour Douala et Yaoundé</p>
+          <p data-i18n="p6_desc">Au Cameroun, beaucoup de rues n'ont pas d'adresse et le prix se négocie au bord de la route. Kamergo remplace l'adresse par un repère (« portail bleu, en face de la pharmacie ») et affiche le prix avant la commande.</p>
+          <ul class="feats">
+            <li data-i18n="p6_f1">Deux applications mobiles, passager et chauffeur, avec carte et suivi en temps réel</li>
+            <li data-i18n="p6_f2">Prix affiché avant la course, paiement en espèces ou par Mobile Money</li>
+            <li data-i18n="p6_f3">Chauffeurs vérifiés et code secret pour démarrer la course</li>
+            <li data-i18n="p6_f4">Back-office d'administration et site de lancement bilingue</li>
+          </ul>
+          <div class="chips"><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Mapbox</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL · PostGIS</span><span class="chip">Redis</span><span class="chip">Socket.IO</span><span class="chip">Astro</span></div>
+          <div class="p-links">
+            <a href="https://www.kamergo.com/" target="_blank" rel="noopener">kamergo.com ↗</a>
+            <small data-i18n="p6_priv">Version de démonstration · code source privé</small>
+          </div>
+        </div>
+        <a class="shot-link" href="https://www.kamergo.com/" target="_blank" rel="noopener">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">www.kamergo.com</span></div>
+            <img class="shot" src="assets/kamergo.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Page d'accueil de Kamergo : « Donnez votre repère. On vient vous chercher. »" data-i18n-alt="p6_alt">
+          </div>
+        </a>
+      </article>
+
       <article class="project">
         <div class="p-meta mono"><span class="tag" data-i18n="p2_tag">Stage &amp; TFE</span><span>2026</span></div>
         <h3>Terra Sana ASBL</h3>
@@ -762,6 +788,11 @@ body{background:transparent}
     fm_note:"Your mail app will open with the message ready to send.",fm_send:"Send message",
     nav_free:"Freelance",menu_open:"Open the menu",menu_close:"Close the menu",
     free_link:"Running a business? I also build your website.",
+    p6_status:"Launching soon",p6_sub:"Ride-hailing and motorbike-taxi app for Douala and Yaoundé",
+    p6_desc:"In Cameroon, many streets have no address and fares are haggled at the roadside. Kamergo replaces the address with a landmark (“blue gate, opposite the pharmacy”) and shows the price before you book.",
+    p6_f1:"Two mobile apps, passenger and driver, with a map and live tracking",p6_f2:"Price shown before the ride, paid in cash or by Mobile Money",
+    p6_f3:"Verified drivers and a secret code to start the ride",p6_f4:"Admin back office and bilingual launch website",
+    p6_priv:"Demo version · private source code",p6_alt:"Kamergo home page: “Give your landmark. We come and pick you up.”",
     p5_status:"Live",p5_sub:"Luxury website for a haute couture house in Douala",
     p5_desc:"The gowns are staged like in a museum. The site draws clients in and turns their wishes into real requests.",
     p5_f1:"A 3D virtual museum you walk through by scrolling",p5_f2:"“Design your outfit” configurator: fabric, cut, colour",
@@ -831,6 +862,11 @@ body{background:transparent}
     fm_note:"Uw mailprogramma opent met het bericht klaar om te versturen.",fm_send:"Bericht versturen",
     nav_free:"Freelance",menu_open:"Menu openen",menu_close:"Menu sluiten",
     free_link:"Hebt u een bedrijf? Ik bouw ook uw website.",
+    p6_status:"Lancering binnenkort",p6_sub:"App voor taxi's en moto-taxi's in Douala en Yaoundé",
+    p6_desc:"In Kameroen hebben veel straten geen adres en wordt de prijs langs de weg onderhandeld. Kamergo vervangt het adres door een herkenningspunt („blauwe poort, tegenover de apotheek”) en toont de prijs vóór de bestelling.",
+    p6_f1:"Twee mobiele apps, passagier en chauffeur, met kaart en live tracking",p6_f2:"Prijs vooraf getoond, betalen met cash of Mobile Money",
+    p6_f3:"Geverifieerde chauffeurs en een geheime code om de rit te starten",p6_f4:"Administratieve back-office en tweetalige lanceringssite",
+    p6_priv:"Demoversie · broncode privé",p6_alt:"Startpagina van Kamergo",
     p5_status:"Online",p5_sub:"Prestigewebsite voor een haute-couturehuis in Douala",
     p5_desc:"De jurken worden tentoongesteld als in een museum. De site trekt klanten aan en zet hun wensen om in concrete aanvragen.",
     p5_f1:"Een virtueel 3D-museum dat je bezoekt door te scrollen",p5_f2:"Configurator „Ontwerp je outfit”: stof, snit, kleur",

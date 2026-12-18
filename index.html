@@ -3,8 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Baudouin Ngondjeup Kepseu</title>
-<meta name="description" content="Portfolio de Baudouin Ngondjeup Kepseu, développeur full-stack junior à Bruxelles : Laravel, React, Flask.">
+<title>Baudouin Ngondjeup Kepseu · NKB, développeur full-stack & freelance</title>
+<meta name="description" content="Portfolio de Baudouin Ngondjeup Kepseu (NKB), développeur full-stack à Bruxelles et freelance : applications métier et sites web sur mesure, en Belgique et au Cameroun.">
+<link rel="canonical" href="https://baudouin-ngondjeup.vercel.app/">
+<meta name="theme-color" content="#080D1A">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://baudouin-ngondjeup.vercel.app/">
+<meta property="og:site_name" content="Baudouin Ngondjeup Kepseu · NKB">
+<meta property="og:title" content="Baudouin Ngondjeup Kepseu · Développeur full-stack & freelance">
+<meta property="og:description" content="Applications métier et sites web sur mesure, de Bruxelles à Douala. Laravel, React, Flask.">
+<meta property="og:image" content="https://baudouin-ngondjeup.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Baudouin Ngondjeup Kepseu, NKB, développeur full-stack et freelance">
+<meta property="og:locale" content="fr_BE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Baudouin Ngondjeup Kepseu · Développeur full-stack & freelance">
+<meta name="twitter:description" content="Applications métier et sites web sur mesure, de Bruxelles à Douala.">
+<meta name="twitter:image" content="https://baudouin-ngondjeup.vercel.app/assets/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -318,6 +337,65 @@ body{background:transparent}
   @keyframes drop{from{opacity:.001;transform:rotate(4deg) translateY(-24px)}}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill .dot{animation:none}}
+
+/* ---------- Petits écrans : rien ne dépasse ---------- */
+.hero-grid>*{min-width:0}
+.free-link{max-width:100%}
+@media (max-width:360px){.hero h1{font-size:2.3rem}.invoice{padding:22px 18px 20px}}
+
+/* ---------- NKB : logo ---------- */
+.brand-mark{width:auto;min-width:32px;padding-inline:8px;letter-spacing:.02em}
+
+/* ---------- Lien freelance dans l'accueil ---------- */
+.free-link{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:22px;padding:10px 16px;border:1px dashed color-mix(in srgb,var(--accent) 55%,var(--line));border-radius:12px;color:var(--text);text-decoration:none;font-size:.95rem;transition:border-color .2s,background .2s}
+.free-link .mono{color:var(--accent);font-size:.7rem}
+.free-link b{color:var(--accent);font-weight:600}
+.free-link:hover{border-style:solid;border-color:var(--accent);background:var(--accent-soft)}
+
+/* ---------- Projet ShaSha ---------- */
+.project.featured.reverse{grid-template-columns:1.25fr .9fr}
+@media (max-width:900px){.project.featured.reverse{grid-template-columns:1fr}}
+.shot-link{display:block;text-decoration:none;border-radius:12px}
+.shot-link .browser{transition:transform .35s ease,box-shadow .35s ease}
+.shot-link:hover .browser{transform:translateY(-4px);box-shadow:0 40px 70px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,138,61,.35)}
+.shot{display:block;width:100%;height:auto;aspect-ratio:1400/875;object-fit:cover;object-position:top}
+
+/* ---------- Freelance / services ---------- */
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:900px){.services{grid-template-columns:1fr}}
+.service{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(22,32,56,.85),rgba(16,24,44,.85));border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px;transition:border-color .25s,transform .25s}
+.service:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));transform:translateY(-3px)}
+.sv-ico{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.sv-ico svg{width:22px;height:22px}
+.service h3{font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em;margin:0}
+.service p{color:var(--muted);margin:0}
+.steps{list-style:none;margin:clamp(28px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;counter-reset:step}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.steps li{background:var(--surface);padding:20px 22px;counter-increment:step}
+.steps li::before{content:"0" counter(step);display:block;font-family:var(--mono);font-size:.74rem;color:var(--accent);margin-bottom:8px}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--muted);font-size:.92rem}
+.sv-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.btn-wa{background:#25D366;color:#062E16}
+.btn-wa:hover{transform:translateY(-2px)}
+
+/* ---------- Menu sur téléphone ---------- */
+.menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);cursor:pointer;place-items:center;flex-shrink:0;padding:0}
+.menu-btn i{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:background .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .25s}
+.menu-btn i::before{top:-6px}.menu-btn i::after{top:6px}
+.nav.open .menu-btn i{background:transparent}
+.nav.open .menu-btn i::before{transform:translateY(6px) rotate(45deg)}
+.nav.open .menu-btn i::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:960px){
+  .nav .wrap{flex-wrap:nowrap;height:62px;padding-block:0;gap:10px}
+  .menu-btn{display:grid}
+  .nav-links{position:absolute;left:0;right:0;top:100%;order:0;width:auto;margin:0;flex-direction:column;gap:2px;overflow:visible;padding:10px clamp(16px,4vw,40px) 18px;background:var(--ground);border-bottom:1px solid var(--line);box-shadow:0 30px 50px -20px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .nav.open .nav-links{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+  .nav-links a{padding:13px 14px;font-size:1.02rem;color:var(--text)}
+}
+@media (max-width:350px){.brand>span:last-child{display:none}}
 </style>
 </head>
 <body>
@@ -327,10 +405,11 @@ body{background:transparent}
 <div class="grain" aria-hidden="true"></div>
 <nav class="nav" aria-label="Navigation principale">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="brand-mark">BN</span><span>Baudouin N.</span></a>
-    <div class="nav-links">
+    <a class="brand" href="#top" aria-label="NKB · Baudouin Ngondjeup Kepseu"><span class="brand-mark">NKB</span><span>Baudouin N.</span></a>
+    <div class="nav-links" id="nav-links">
       <a href="#about" data-i18n="nav_about">À propos</a>
       <a href="#work" data-i18n="nav_work">Projets</a>
+      <a href="#services" data-i18n="nav_free">Freelance</a>
       <a href="#journey" data-i18n="nav_journey">Parcours</a>
       <a href="#skills" data-i18n="nav_skills">Compétences</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
@@ -340,6 +419,7 @@ body{background:transparent}
       <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
       <button type="button" id="lang-nl" data-lang="nl" aria-pressed="false">NL</button>
     </div>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu" data-i18n-aria="menu_open"><i></i></button>
   </div>
 </nav>
 
@@ -357,6 +437,7 @@ body{background:transparent}
         <a class="btn btn-primary" href="#work"><span data-i18n="cta_work">Voir mes projets</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="#contact" data-i18n="cta_contact">Me contacter</a>
       </div>
+      <a class="free-link rise d5" href="#services"><span class="mono">Freelance · NKB</span><span data-i18n="free_link">Vous êtes une entreprise ? Je crée aussi votre site web.</span><b aria-hidden="true">→</b></a>
     </div>
 
     <div class="invoice-wrap rise d5"><aside class="invoice" id="invoice" aria-label="Carte de présentation au format facture">
@@ -461,6 +542,29 @@ body{background:transparent}
         </div>
       </article>
 
+      <article class="project featured reverse">
+        <a class="shot-link" href="https://shasha-designs.vercel.app/" target="_blank" rel="noopener">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">shasha-designs.vercel.app</span></div>
+            <img class="shot" src="assets/shasha-designs.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Page d'accueil du site ShaSha Designs : « L'Afrique se porte en majesté »" data-i18n-alt="p5_alt">
+          </div>
+        </a>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="p-meta mono"><span class="tag">Freelance · NKB</span><span>2026</span><span data-i18n="p5_status">En ligne</span></div>
+          <h3>ShaSha Designs</h3>
+          <p class="sub" data-i18n="p5_sub">Site de prestige pour une maison de haute couture à Douala</p>
+          <p data-i18n="p5_desc">Les robes sont mises en scène comme dans un musée. Le site attire les clientes et transforme leurs envies en demandes concrètes.</p>
+          <ul class="feats">
+            <li data-i18n="p5_f1">Musée virtuel en 3D qui se visite en faisant défiler la page</li>
+            <li data-i18n="p5_f2">Configurateur « Créez votre tenue » : tissu, coupe, couleur</li>
+            <li data-i18n="p5_f3">Prise de rendez-vous et demandes envoyées sur WhatsApp</li>
+            <li data-i18n="p5_f4">Site bilingue français / anglais, animé et adapté au téléphone</li>
+          </ul>
+          <div class="chips"><span class="chip">HTML / CSS</span><span class="chip">JavaScript</span><span class="chip">GSAP</span><span class="chip">CSS 3D</span><span class="chip">Vercel</span></div>
+          <div class="p-links"><a href="https://shasha-designs.vercel.app/" target="_blank" rel="noopener"><span data-i18n="p5_link">Voir le site</span> ↗</a></div>
+        </div>
+      </article>
+
       <article class="project">
         <div class="p-meta mono"><span class="tag" data-i18n="p2_tag">Stage &amp; TFE</span><span>2026</span></div>
         <h3>Terra Sana ASBL</h3>
@@ -489,7 +593,31 @@ body{background:transparent}
   </div>
 </section>
 
-<section id="journey">
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow mono">Freelance · NKB</span><h2 data-i18n="sv_h">Votre site, de l'idée à la mise en ligne.</h2></div>
+      <p data-i18n="sv_p">Sous le nom NKB, je crée des sites web et des applications pour les entreprises et les créateurs, en Belgique comme au Cameroun. Un seul interlocuteur, du premier échange au suivi.</p>
+    </div>
+    <div class="services">
+      <article class="service"><span class="sv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span><h3 data-i18n="sv1_h">Site vitrine</h3><p data-i18n="sv1_p">Présentez votre activité avec un site rapide, élégant sur téléphone et facile à trouver sur Google.</p><div class="chips"><span class="chip" data-i18n="sv_c1">Design sur mesure</span><span class="chip" data-i18n="sv_c2">Mobile</span><span class="chip" data-i18n="sv_c3">Référencement</span></div></article>
+      <article class="service"><span class="sv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/></svg></span><h3 data-i18n="sv2_h">Site de prestige</h3><p data-i18n="sv2_p">Animations, galerie, prise de rendez-vous, plusieurs langues : un site qui marque les esprits, comme celui de ShaSha Designs.</p><div class="chips"><span class="chip" data-i18n="sv_c4">Animations</span><span class="chip" data-i18n="sv_c5">Multilingue</span><span class="chip">WhatsApp</span></div></article>
+      <article class="service"><span class="sv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><h3 data-i18n="sv3_h">Application métier</h3><p data-i18n="sv3_p">Facturation, rendez-vous, gestion de dossiers ou de stock : l'outil sur mesure qui fait gagner du temps à votre équipe.</p><div class="chips"><span class="chip" data-i18n="sv_c6">Facturation</span><span class="chip" data-i18n="sv_c7">Tableau de bord</span><span class="chip" data-i18n="sv_c8">Sur mesure</span></div></article>
+    </div>
+    <ol class="steps">
+      <li><b data-i18n="sv_s1">On en parle</b><span data-i18n="sv_s1p">Vos besoins, vos idées, votre budget.</span></li>
+      <li><b data-i18n="sv_s2">La maquette</b><span data-i18n="sv_s2p">Vous voyez votre site avant qu'il soit codé.</span></li>
+      <li><b data-i18n="sv_s3">Le développement</b><span data-i18n="sv_s3p">Je construis, vous suivez l'avancement.</span></li>
+      <li><b data-i18n="sv_s4">La mise en ligne</b><span data-i18n="sv_s4p">Votre site est en ligne, et je reste disponible.</span></li>
+    </ol>
+    <div class="sv-ctas">
+      <a class="btn btn-wa" data-wa href="https://wa.me/32491856123" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="sv_wa">Parler de mon projet sur WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#contact" id="sv-mail" data-i18n="sv_mail">Écrire un message</a>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="alt">
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow mono" data-i18n="j_eye">Parcours</span><h2 data-i18n="j_h">De Douala à Bruxelles.</h2></div>
@@ -515,7 +643,7 @@ body{background:transparent}
   </div>
 </section>
 
-<section id="skills" class="alt">
+<section id="skills">
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow mono" data-i18n="s_eye">Compétences</span><h2 data-i18n="s_h">Ma boîte à outils.</h2></div>
@@ -538,6 +666,7 @@ body{background:transparent}
       <h2 data-i18n="c_h">Un poste, un stage, un projet ?</h2>
       <p class="intro" data-i18n="c_p">Disponible dès maintenant pour un job étudiant ou un temps partiel, et ouvert à une embauche sous réserve de mon diplôme (octobre 2027). Je réponds à chaque message, en général sous 24 heures.</p>
       <ul class="channels">
+        <li><a data-wa href="https://wa.me/32491856123" target="_blank" rel="noopener"><span class="ch-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span><small>WhatsApp</small><b>+32 491 85 61 23</b></span></a></li>
         <li><a href="mailto:baudzyly@gmail.com"><span class="ch-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small data-i18n="c_mail">E-mail</small><b>baudzyly@gmail.com</b></span></a></li>
         <li><a href="https://www.linkedin.com/in/baudouin-ngondjeup" target="_blank" rel="noopener"><span class="ch-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.86 2.6 4.86 6V21h-4v-5c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75Z"/></svg></span><span><small>LinkedIn</small><b>in/baudouin-ngondjeup</b></span></a></li>
         <li><a href="https://github.com/baudouin123" target="_blank" rel="noopener"><span class="ch-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.46-1.1-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></span><span><small>GitHub</small><b>github.com/baudouin123</b></span></a></li>
@@ -573,7 +702,7 @@ body{background:transparent}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year">2026</span> Baudouin Ngondjeup Kepseu</span>
+    <span>© <span id="year">2026</span> Baudouin Ngondjeup Kepseu · NKB</span>
     <span data-i18n="foot">Conçu et développé à Bruxelles</span>
     <a href="#top" data-i18n="top">Retour en haut ↑</a>
   </div>
@@ -631,6 +760,23 @@ body{background:transparent}
     t_job:"Job offer",t_intern:"Student job / internship",t_free:"Freelance project",t_other:"Other",
     fm_msg:"Message",fm_msg_ph:"Tell me about the role or project…",
     fm_note:"Your mail app will open with the message ready to send.",fm_send:"Send message",
+    nav_free:"Freelance",menu_open:"Open the menu",menu_close:"Close the menu",
+    free_link:"Running a business? I also build your website.",
+    p5_status:"Live",p5_sub:"Luxury website for a haute couture house in Douala",
+    p5_desc:"The gowns are staged like in a museum. The site draws clients in and turns their wishes into real requests.",
+    p5_f1:"A 3D virtual museum you walk through by scrolling",p5_f2:"“Design your outfit” configurator: fabric, cut, colour",
+    p5_f3:"Appointment booking and requests sent straight to WhatsApp",p5_f4:"Bilingual French / English site, animated and mobile-friendly",
+    p5_link:"Visit the site",p5_alt:"ShaSha Designs home page: “Africa dressed in majesty”",
+    sv_h:"Your website, from idea to launch.",
+    sv_p:"Under the name NKB, I build websites and applications for businesses and creators, in Belgium and in Cameroon. One single contact, from the first chat to aftercare.",
+    sv1_h:"Showcase website",sv1_p:"Present your business with a fast website that looks great on phones and is easy to find on Google.",
+    sv2_h:"Luxury website",sv2_p:"Animations, gallery, booking, several languages: a site people remember, like the one for ShaSha Designs.",
+    sv3_h:"Business application",sv3_p:"Invoicing, bookings, case or stock management: the custom tool that saves your team time.",
+    sv_c1:"Custom design",sv_c2:"Mobile",sv_c3:"SEO",sv_c4:"Animations",sv_c5:"Multilingual",sv_c6:"Invoicing",sv_c7:"Dashboard",sv_c8:"Custom-built",
+    sv_s1:"We talk",sv_s1p:"Your needs, your ideas, your budget.",sv_s2:"The mockup",sv_s2p:"You see your site before it is coded.",
+    sv_s3:"The build",sv_s3p:"I build it, you follow the progress.",sv_s4:"The launch",sv_s4p:"Your site goes live, and I stay available.",
+    sv_wa:"Talk about my project on WhatsApp",sv_mail:"Send a message",
+    wa_msg:"Hello NKB, I saw your portfolio and I would like to talk about a project.",
     foot:"Designed and built in Brussels",top:"Back to top ↑"
   };
   const NL = {
@@ -683,16 +829,43 @@ body{background:transparent}
     t_job:"Vacature",t_intern:"Studentenjob / stage",t_free:"Freelanceopdracht",t_other:"Andere",
     fm_msg:"Bericht",fm_msg_ph:"Vertel me over de job of het project…",
     fm_note:"Uw mailprogramma opent met het bericht klaar om te versturen.",fm_send:"Bericht versturen",
+    nav_free:"Freelance",menu_open:"Menu openen",menu_close:"Menu sluiten",
+    free_link:"Hebt u een bedrijf? Ik bouw ook uw website.",
+    p5_status:"Online",p5_sub:"Prestigewebsite voor een haute-couturehuis in Douala",
+    p5_desc:"De jurken worden tentoongesteld als in een museum. De site trekt klanten aan en zet hun wensen om in concrete aanvragen.",
+    p5_f1:"Een virtueel 3D-museum dat je bezoekt door te scrollen",p5_f2:"Configurator „Ontwerp je outfit”: stof, snit, kleur",
+    p5_f3:"Afspraken boeken en aanvragen rechtstreeks via WhatsApp",p5_f4:"Tweetalige site Frans / Engels, geanimeerd en mobielvriendelijk",
+    p5_link:"Bekijk de site",p5_alt:"Startpagina van de website van ShaSha Designs",
+    sv_h:"Uw website, van idee tot lancering.",
+    sv_p:"Onder de naam NKB bouw ik websites en applicaties voor bedrijven en makers, in België en in Kameroen. Eén aanspreekpunt, van het eerste gesprek tot de opvolging.",
+    sv1_h:"Bedrijfswebsite",sv1_p:"Stel uw activiteit voor met een snelle website die er goed uitziet op de gsm en makkelijk te vinden is op Google.",
+    sv2_h:"Prestigewebsite",sv2_p:"Animaties, galerij, afspraken, meerdere talen: een site die bijblijft, zoals die van ShaSha Designs.",
+    sv3_h:"Bedrijfsapplicatie",sv3_p:"Facturatie, afspraken, dossier- of voorraadbeheer: de tool op maat die uw team tijd bespaart.",
+    sv_c1:"Design op maat",sv_c2:"Mobiel",sv_c3:"SEO",sv_c4:"Animaties",sv_c5:"Meertalig",sv_c6:"Facturatie",sv_c7:"Dashboard",sv_c8:"Op maat",
+    sv_s1:"We praten",sv_s1p:"Uw noden, uw ideeën, uw budget.",sv_s2:"Het ontwerp",sv_s2p:"U ziet uw site voor hij gecodeerd wordt.",
+    sv_s3:"De ontwikkeling",sv_s3p:"Ik bouw, u volgt de voortgang.",sv_s4:"De lancering",sv_s4p:"Uw site staat online, en ik blijf beschikbaar.",
+    sv_wa:"Mijn project bespreken via WhatsApp",sv_mail:"Een bericht sturen",
+    wa_msg:"Hallo NKB, ik heb uw portfolio gezien en wil graag een project bespreken.",
     foot:"Ontworpen en ontwikkeld in Brussel",top:"Terug naar boven ↑"
   };
-  const nodes = [...document.querySelectorAll("[data-i18n],[data-i18n-html],[data-i18n-ph]")];
-  const FR = {};
+  const nodes = [...document.querySelectorAll("[data-i18n],[data-i18n-html],[data-i18n-ph],[data-i18n-alt],[data-i18n-aria]")];
+  const FR = {menu_open:"Ouvrir le menu",menu_close:"Fermer le menu",wa_msg:"Bonjour NKB, j'ai vu votre portfolio et j'aimerais parler d'un projet."};
   nodes.forEach(n=>{
     if(n.dataset.i18n) FR[n.dataset.i18n]=n.textContent;
     if(n.dataset.i18nHtml) FR[n.dataset.i18nHtml]=n.innerHTML;
     if(n.dataset.i18nPh) FR[n.dataset.i18nPh]=n.getAttribute("placeholder");
+    if(n.dataset.i18nAlt) FR[n.dataset.i18nAlt]=n.getAttribute("alt");
   });
   let lang = "fr";
+  // Menu sur téléphone
+  const navEl=document.querySelector(".nav"), menuBtn=document.getElementById("menu-btn");
+  function menuLabel(){const d=lang==="en"?EN:(lang==="nl"?NL:FR);menuBtn.setAttribute("aria-label",navEl.classList.contains("open")?d.menu_close:d.menu_open);}
+  function setMenu(open){navEl.classList.toggle("open",open);menuBtn.setAttribute("aria-expanded",String(open));menuLabel();}
+  menuBtn.addEventListener("click",()=>setMenu(!navEl.classList.contains("open")));
+  document.querySelectorAll(".nav-links a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&navEl.classList.contains("open")){setMenu(false);menuBtn.focus();}});
+  document.addEventListener("click",e=>{if(navEl.classList.contains("open")&&!navEl.contains(e.target))setMenu(false);});
+  matchMedia("(min-width:961px)").addEventListener("change",e=>{if(e.matches)setMenu(false);});
   function setDate(){
     const d=new Date();
     document.getElementById("inv-date").textContent=d.toLocaleDateString(lang==="fr"?"fr-BE":(lang==="nl"?"nl-BE":"en-GB"),{day:"2-digit",month:"2-digit",year:"numeric"});
@@ -703,7 +876,10 @@ body{background:transparent}
       if(n.dataset.i18n && dict[n.dataset.i18n]!=null) n.textContent=dict[n.dataset.i18n];
       if(n.dataset.i18nHtml && dict[n.dataset.i18nHtml]!=null) n.innerHTML=dict[n.dataset.i18nHtml];
       if(n.dataset.i18nPh && dict[n.dataset.i18nPh]!=null) n.setAttribute("placeholder",dict[n.dataset.i18nPh]);
+      if(n.dataset.i18nAlt && dict[n.dataset.i18nAlt]!=null) n.setAttribute("alt",dict[n.dataset.i18nAlt]);
     });
+    document.querySelectorAll("[data-wa]").forEach(a=>a.href="https://wa.me/32491856123?text="+encodeURIComponent(dict.wa_msg));
+    menuLabel();
     document.documentElement.lang=l;
     document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
     setDate();
@@ -741,6 +917,7 @@ body{background:transparent}
   }
   addEventListener("scroll",onScroll,{passive:true}); onScroll();
 
+  const svMail=document.getElementById("sv-mail"); if(svMail) svMail.addEventListener("click",()=>{const r=document.getElementById("t-free"); if(r) r.checked=true;});
   // Contact form -> mailto
   const form=document.getElementById("contact-form");
   const status=document.getElementById("form-status");
